@@ -1,0 +1,8 @@
+{
+  "name": "Remix Simulador Revalida Prático",
+  "description": "Simulador completo para treinamento da prova prática de revalidação médica (INEP Revalida) com estações simuladas de OSCE, IA para atores e avaliação PEP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
